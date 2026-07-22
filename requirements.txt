@@ -7,4 +7,4 @@ torch
 numpy
 PyAudio==0.2.14
 websocket-client==1.6.2
-pyperclip==1.8.2
+pyperclip==1.11.0
