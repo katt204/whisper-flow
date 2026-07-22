@@ -1,0 +1,10 @@
+# runtime dependencies only (dev/test tooling lives in requirements-dev.txt)
+fastapi==0.108.0
+uvicorn[standard]==0.51.0
+python-multipart==0.0.9
+openai-whisper==20250625
+torch
+numpy
+PyAudio==0.2.14
+websocket-client==1.6.2
+pyperclip==1.8.2
